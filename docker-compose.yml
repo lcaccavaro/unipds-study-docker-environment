@@ -1,0 +1,10 @@
+services:
+  unipds-study:
+    build: .
+    image: lcaccavaro/unipds-study-docker-environment:latest
+    container_name: unipds-study-environment
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    stdin_open: true
+    tty: true
